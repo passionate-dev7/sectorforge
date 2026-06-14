@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sectorforge"
+version = "1.0.0"
+description = "CMC Category/Sector Rotation Strategy Skill — BNB Hack Track 2"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27.0",
+    "pandas>=2.0.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "openai>=1.30.0",
+    "jsonschema>=4.22.0",
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sectorforge*"]
+
+[project.scripts]
+sectorforge = "sectorforge.run:main"

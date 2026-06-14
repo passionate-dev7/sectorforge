@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shared"
+version = "0.1.0"
+description = "Shared library for BNB Hack AI Trading Agent Edition"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28",
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "requests>=2.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.0",
+    "pytest-httpx",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shared*"]
+
+[tool.pytest.ini_options]
+# Prevent pytest from trying to collect source modules as test files.
+# TestnetExecutor in shared/execution.py has an __init__ and is not a test class.
+norecursedirs = [".venv", "*.egg-info", "__pycache__", ".git"]
+python_classes = ["Test"]
+python_files = ["test_*.py"]
+filterwarnings = [
+    "ignore::pytest.PytestCollectionWarning",
+    "ignore::pytest.PytestUnknownMarkWarning",
+]
+markers = [
+    "slow: marks tests as slow (run with -m slow)",
+]
