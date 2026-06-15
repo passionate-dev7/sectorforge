@@ -1,0 +1,916 @@
+{
+  "_meta": {
+    "chain_id": 56,
+    "network": "bsc-mainnet",
+    "source": [
+      "CoinMarketCap /v2/cryptocurrency/info (BEP-20 contract_address filtered to BNB Smart Chain)",
+      "EIP-55 checksum via web3.py Web3.to_checksum_address",
+      "149-token canonical list from hackathon brief"
+    ],
+    "note": "149 eligible BEP-20 tokens for BNB Hack AI Trading Agent competition. Addresses are BSC mainnet (chain_id 56) EIP-55 checksummed contract addresses. WBNB = route hop only. Entries with address=null and confirm=true need manual verification.",
+    "confirm_canonical_list": "CONFIRM the exact official 149-token list from competition organizers or check registry contract 0x212c61B9B72C95d95BF29CF032F5E5635629Aed5"
+  },
+  "ETH": {
+    "address": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+    "name": "BNB pegged Ethereum",
+    "cmc_id": 1027,
+    "confirm": false
+  },
+  "USDT": {
+    "address": "0x55d398326f99059fF775485246999027B3197955",
+    "name": "Tether USDt (BEP-20)",
+    "cmc_id": 825,
+    "confirm": false
+  },
+  "USDC": {
+    "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+    "name": "USD Coin (BEP-20)",
+    "cmc_id": 3408,
+    "confirm": false
+  },
+  "XRP": {
+    "address": "0x1D2F0da169ceB9fC7B3144628dB156f3F6c60dBE",
+    "name": "BNB pegged XRP Token",
+    "cmc_id": 52,
+    "confirm": false
+  },
+  "TRX": {
+    "address": "0xCE7de646e7208a4Ef112cb6ed5038FA6cC6b12e3",
+    "name": "BNB pegged TRON",
+    "cmc_id": 1958,
+    "confirm": false
+  },
+  "DOGE": {
+    "address": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+    "name": "BNB pegged Dogecoin",
+    "cmc_id": 74,
+    "confirm": false
+  },
+  "ZEC": {
+    "address": "0x1Ba42e5193dfA8B03D15dd1B86a3113bbBEF8Eeb",
+    "name": "BNB pegged Zcash Token",
+    "cmc_id": 1437,
+    "confirm": false
+  },
+  "ADA": {
+    "address": "0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47",
+    "name": "BNB pegged Cardano Token",
+    "cmc_id": 2010,
+    "confirm": false
+  },
+  "LINK": {
+    "address": "0xF8A0BF9cF54Bb92F17374d9e9A321E6a111a51bD",
+    "name": "BNB pegged ChainLink Token",
+    "cmc_id": 1975,
+    "confirm": false
+  },
+  "BCH": {
+    "address": "0x8fF795a6F4D97E7887C79beA79aba5cc76444aDf",
+    "name": "BNB pegged Bitcoin Cash Token",
+    "cmc_id": 1831,
+    "confirm": false
+  },
+  "DAI": {
+    "address": "0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3",
+    "name": "Dai Stablecoin (BEP-20)",
+    "cmc_id": 4943,
+    "confirm": false
+  },
+  "TON": {
+    "address": "0x76A797A59Ba2C17726896976B7B3747BfD1d220f",
+    "name": "Toncoin (BEP-20)",
+    "cmc_id": 11419,
+    "confirm": false
+  },
+  "USD1": {
+    "address": "0x8d0D000Ee44948FC98c9B98A4FA4921476f08B0d",
+    "name": "World Liberty Financial USD",
+    "cmc_id": 36148,
+    "confirm": false
+  },
+  "USDe": {
+    "address": "0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34",
+    "name": "Ethena USDe (BEP-20)",
+    "cmc_id": 29470,
+    "confirm": false
+  },
+  "M": {
+    "address": "0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa",
+    "name": "MemeCore",
+    "cmc_id": 35491,
+    "confirm": false
+  },
+  "LTC": {
+    "address": "0x4338665CBB7B2485A8855A139b75D5e34AB0DB94",
+    "name": "BNB pegged Litecoin Token",
+    "cmc_id": 2,
+    "confirm": false
+  },
+  "AVAX": {
+    "address": "0x1CE0c2827e2eF14D5C4f29a091d735A204794041",
+    "name": "Binance-Peg Avalanche Token",
+    "cmc_id": 5805,
+    "confirm": false
+  },
+  "SHIB": {
+    "address": "0x2859e4544C4bB03966803b044A93563Bd2D0DD4D",
+    "name": "Shiba Inu (BEP-20)",
+    "cmc_id": 5994,
+    "confirm": false
+  },
+  "XAUt": {
+    "address": "0x21cAef8A43163Eea865baeE23b9C2E327696A3bf",
+    "name": "Tether Gold (BEP-20)",
+    "cmc_id": 5176,
+    "confirm": false
+  },
+  "WLFI": {
+    "address": "0x47474747477b199288bF72a1D702f7Fe0Fb1DEeA",
+    "name": "World Liberty Financial",
+    "cmc_id": 33251,
+    "confirm": false
+  },
+  "H": {
+    "address": null,
+    "name": "Humanity Protocol (H) - no BSC BEP-20 contract; Ethereum-only per CMC id=36922",
+    "cmc_id": 36922,
+    "confirm": true,
+    "note": "CMC id=36922 lists Humanity (H) on Ethereum only. No BSC contract address found."
+  },
+  "DOT": {
+    "address": "0x7083609fCE4d1d8Dc0C979AAb8c869Ea2C873402",
+    "name": "BNB pegged Polkadot Token",
+    "cmc_id": 6636,
+    "confirm": false
+  },
+  "UNI": {
+    "address": "0xBf5140A22578168FD562DCcF235E5D43A02ce9B1",
+    "name": "BNB pegged Uniswap",
+    "cmc_id": 7083,
+    "confirm": false
+  },
+  "ASTER": {
+    "address": "0x000Ae314E2A2172a039B26378814C252734f556A",
+    "name": "Aster Protocol (BSC)",
+    "cmc_id": 36341,
+    "confirm": false
+  },
+  "DEXE": {
+    "address": "0x6E88056E8376Ae7709496Ba64d37fa2f8015ce3e",
+    "name": "DeXe Protocol",
+    "cmc_id": 7326,
+    "confirm": false
+  },
+  "USDD": {
+    "address": "0x45E51bc23D592EB2DBA86da3985299f7895d66Ba",
+    "name": "USDD (BEP-20)",
+    "cmc_id": 19891,
+    "confirm": false
+  },
+  "ETC": {
+    "address": "0x3d6545b08693daE087E957cb1180ee38B9e3c25E",
+    "name": "BNB pegged Ethereum Classic",
+    "cmc_id": 1321,
+    "confirm": false
+  },
+  "AAVE": {
+    "address": "0xfb6115445Bff7b52FeB98650C87f44907E58f802",
+    "name": "Binance-Peg Aave Token",
+    "cmc_id": 7278,
+    "confirm": false
+  },
+  "ATOM": {
+    "address": "0x0Eb3a705fc54725037CC9e008bDede697f62F335",
+    "name": "BNB pegged Cosmos Token",
+    "cmc_id": 3794,
+    "confirm": false
+  },
+  "U": {
+    "address": "0x6f88DBed8f178F71F6A0C27Df10D4f0B8dDf4444",
+    "name": "U (BSC)",
+    "cmc_id": 36853,
+    "confirm": false
+  },
+  "STABLE": {
+    "address": "0x011EBe7d75E2C9D1E0bD0be0bEf5C36f0A90075F",
+    "name": "Stable",
+    "cmc_id": 38892,
+    "confirm": false
+  },
+  "FIL": {
+    "address": "0x0D8Ce2A99Bb6e3B7Db580eD848240e4a0F9aE153",
+    "name": "BNB pegged Filecoin",
+    "cmc_id": 2280,
+    "confirm": false
+  },
+  "INJ": {
+    "address": "0xa2B726B1145A4773F68593CF171187d8EBe4d495",
+    "name": "Injective Protocol (BEP-20)",
+    "cmc_id": 7226,
+    "confirm": false
+  },
+  "BNBLIFE": {
+    "address": null,
+    "name": "币安人生 (BNB Life) - Chinese token not found in CMC; BSC address unresolvable",
+    "cmc_id": null,
+    "confirm": true,
+    "note": "Symbol 'BNBLIFE' rejected by CMC API. Chinese name 币安人生 not found via CMC map search. Cannot resolve BSC address without confirmed CMC ID."
+  },
+  "NIGHT": {
+    "address": "0xFe930c2d63AeD9b82fC4DBC801920dD2c1a3224F",
+    "name": "Midnight (NIGHT)",
+    "cmc_id": 39064,
+    "confirm": false
+  },
+  "FET": {
+    "address": "0x031b41e504677879370e9DBcF937283A8691Fa7f",
+    "name": "Artificial Superintelligence Alliance (FET)",
+    "cmc_id": 3773,
+    "confirm": false
+  },
+  "TUSD": {
+    "address": "0x40af3827F39D0EAcBF4A168f8D4ee67c121D11c9",
+    "name": "TrueUSD (BEP-20)",
+    "cmc_id": 2563,
+    "confirm": false
+  },
+  "BONK": {
+    "address": "0xA697e272a73744b343528C3Bc4702F2565b2F422",
+    "name": "Bonk (BEP-20)",
+    "cmc_id": 23095,
+    "confirm": false
+  },
+  "PENGU": {
+    "address": "0x6418c0dd099a9FDA397C766304CDd918233E8847",
+    "name": "Pudgy Penguins (BEP-20)",
+    "cmc_id": 34466,
+    "confirm": false
+  },
+  "CAKE": {
+    "address": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+    "name": "PancakeSwap Token",
+    "cmc_id": 7186,
+    "confirm": false
+  },
+  "SIREN": {
+    "address": "0x997A58129890bBdA032231A52eD1ddC845fc18e1",
+    "name": "Siren (BEP-20)",
+    "cmc_id": 35766,
+    "confirm": false
+  },
+  "LUNC": {
+    "address": "0x156ab3346823B651294766e23e6Cf87254d68962",
+    "name": "Terra Classic (BEP-20)",
+    "cmc_id": 4172,
+    "confirm": false
+  },
+  "ZRO": {
+    "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+    "name": "LayerZero Token",
+    "cmc_id": 26997,
+    "confirm": false
+  },
+  "KITE": {
+    "address": "0x904567252D8F48555b7447c67dCA23F0372E16be",
+    "name": "Kite (BSC)",
+    "cmc_id": 38828,
+    "confirm": false
+  },
+  "FDUSD": {
+    "address": "0xc5f0f7b66764F6ec8C8Dff7BA683102295E16409",
+    "name": "First Digital USD",
+    "cmc_id": 26081,
+    "confirm": false
+  },
+  "BEAT": {
+    "address": "0xcf3232B85b43BCa90E51D38cc06Cc8bB8C8A3E36",
+    "name": "Audiera (BEAT)",
+    "cmc_id": 38837,
+    "confirm": false
+  },
+  "PIEVERSE": {
+    "address": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+    "name": "Pieverse",
+    "cmc_id": 38849,
+    "confirm": false
+  },
+  "BTT": {
+    "address": "0x352Cb5E19b12FC216548a2677bD0fce83BaE434B",
+    "name": "BitTorrent [New] (BEP-20)",
+    "cmc_id": 16086,
+    "confirm": false
+  },
+  "NFT": {
+    "address": "0x20eE7B720f4E4c4FFcB00C4065cdae55271aECCa",
+    "name": "AINFT (BEP-20)",
+    "cmc_id": 9816,
+    "confirm": false
+  },
+  "EDGE": {
+    "address": "0x70f2EADf1CA1969FF42b0c78e9DA519e8937cbaF",
+    "name": "edgeX (BEP-20)",
+    "cmc_id": 39720,
+    "confirm": false
+  },
+  "FLOKI": {
+    "address": "0xfb5B838b6cfEEdC2873aB27866079AC55363D37E",
+    "name": "FLOKI (BEP-20)",
+    "cmc_id": 10804,
+    "confirm": false
+  },
+  "LDO": {
+    "address": "0x986854779804799C1d68867F5E03e601E781e41b",
+    "name": "Lido DAO (BEP-20)",
+    "cmc_id": 8000,
+    "confirm": false
+  },
+  "B": {
+    "address": "0x6bdcCe4A559076e37755a78Ce0c06214E59e4444",
+    "name": "BUILDon (B)",
+    "cmc_id": 36532,
+    "confirm": false
+  },
+  "FF": {
+    "address": "0xAC23B90A79504865D52B49B327328411a23d4dB2",
+    "name": "Falcon Finance (FF)",
+    "cmc_id": 38482,
+    "confirm": false
+  },
+  "PENDLE": {
+    "address": "0xb3Ed0A426155B79B898849803E3B36552f7ED507",
+    "name": "Pendle Finance",
+    "cmc_id": 9481,
+    "confirm": false
+  },
+  "NEX": {
+    "address": "0x365DE036A1F7dcCb621530d517133521debB2013",
+    "name": "Nexus (NEX)",
+    "cmc_id": 39965,
+    "confirm": false
+  },
+  "STG": {
+    "address": "0xB0D502E938ed5f4df2E681fE6E419ff29631d62b",
+    "name": "Stargate Finance",
+    "cmc_id": 18934,
+    "confirm": false
+  },
+  "AXS": {
+    "address": "0x715D400F88C167884bbCc41C5FeA407ed4D2f8A0",
+    "name": "Axie Infinity Shard (BEP-20)",
+    "cmc_id": 6783,
+    "confirm": false
+  },
+  "TWT": {
+    "address": "0x4B0F1812e5Df2A09796481Ff14017e6005508003",
+    "name": "Trust Wallet Token",
+    "cmc_id": 5964,
+    "confirm": false
+  },
+  "HOME": {
+    "address": "0x4BfAa776991E85e5f8b1255461cbbd216cFc714f",
+    "name": "Defi App (HOME)",
+    "cmc_id": 36133,
+    "confirm": false
+  },
+  "RAY": {
+    "address": "0x13b6A55662f6591f8B8408Af1C73B017E32eEdB8",
+    "name": "Raydium (BEP-20)",
+    "cmc_id": 8526,
+    "confirm": false
+  },
+  "COMP": {
+    "address": "0x52CE071Bd9b1C4B00A0b92D298c512478CaD67e8",
+    "name": "BNB pegged Compound Token",
+    "cmc_id": 5692,
+    "confirm": false
+  },
+  "GWEI": {
+    "address": "0x30117E4bC17d7B044194b76A38365C53b72F7D49",
+    "name": "ETHGas (GWEI)",
+    "cmc_id": 39379,
+    "confirm": false
+  },
+  "XCN": {
+    "address": "0x7324c7C0d95CEBC73eEa7E85CbAac0dBdf88a05b",
+    "name": "Onyxcoin (XCN)",
+    "cmc_id": 18679,
+    "confirm": false
+  },
+  "GENIUS": {
+    "address": "0x1F12B85aAC097E43Aa1555b2881E98a51090e9A6",
+    "name": "Genius Terminal (BSC)",
+    "cmc_id": 39841,
+    "confirm": false
+  },
+  "XPL": {
+    "address": "0x405FBc9004D857903bFD6b3357792D71a50726b0",
+    "name": "Plasma (XPL)",
+    "cmc_id": 36645,
+    "confirm": false
+  },
+  "BAT": {
+    "address": "0x101d82428437127bF1608F699CD651e6Abf9766E",
+    "name": "Basic Attention Token (BEP-20)",
+    "cmc_id": 1697,
+    "confirm": false
+  },
+  "SKYAI": {
+    "address": "0x92aa03137385F18539301349dcfC9EbC923fFb10",
+    "name": "SKYAI (BSC)",
+    "cmc_id": 36300,
+    "confirm": false
+  },
+  "APE": {
+    "address": "0x8f86a15EC17cb3369d8b3E666dAdBC11daA82b79",
+    "name": "ApeCoin (BEP-20)",
+    "cmc_id": 18876,
+    "confirm": false
+  },
+  "IP": {
+    "address": "0x4d6394bC3031F751EdcE368C189b0E060b527107",
+    "name": "Story (IP)",
+    "cmc_id": 35626,
+    "confirm": false
+  },
+  "SFP": {
+    "address": "0xD41FDb03Ba84762dD66a0af1a6C8540FF1ba5dfb",
+    "name": "SafePal (SFP)",
+    "cmc_id": 8119,
+    "confirm": false
+  },
+  "TAG": {
+    "address": "0x208bF3E7dA9639f1Eaefa2DE78c23396B0682025",
+    "name": "Tagger (TAG)",
+    "cmc_id": 34958,
+    "confirm": false
+  },
+  "NXPC": {
+    "address": "0xf2b51CC1850fEd939658317a22d73d3482767591",
+    "name": "NEXPACE (NXPC)",
+    "cmc_id": 36044,
+    "confirm": false
+  },
+  "AB": {
+    "address": "0x95034f653D5D161890836Ad2B6b8cc49D14e029a",
+    "name": "AB (BSC)",
+    "cmc_id": 3871,
+    "confirm": false
+  },
+  "SAHARA": {
+    "address": "0xFDFfB411C4A70AA7C95D5C981a6Fb4Da867e1111",
+    "name": "Sahara AI",
+    "cmc_id": 36671,
+    "confirm": false
+  },
+  "1INCH": {
+    "address": "0x111111111117dC0aa78b770fA6A738034120C302",
+    "name": "1inch (BEP-20)",
+    "cmc_id": 8104,
+    "confirm": false
+  },
+  "CHEEMS": {
+    "address": "0x0DF0587216a4a1bB7d5082fdc491d93d2dD4B413",
+    "name": "Cheems (cheems.pet BSC)",
+    "cmc_id": 33280,
+    "confirm": false
+  },
+  "BANANAS31": {
+    "address": "0x3d4f0513E8a29669B960f9dBcA61861548A9A760",
+    "name": "Banana For Scale (BANANAS31)",
+    "cmc_id": 34118,
+    "confirm": false
+  },
+  "RIVER": {
+    "address": "0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3",
+    "name": "River (BEP-20)",
+    "cmc_id": 38417,
+    "confirm": false
+  },
+  "MYX": {
+    "address": "0xD82544bf0dfe8385eF8FA34D67e6e4940CC63e16",
+    "name": "MYX Finance",
+    "cmc_id": 36410,
+    "confirm": false
+  },
+  "RAVE": {
+    "address": "0x97693439EA2f0ecdeb9135881E49f354656a911c",
+    "name": "RaveDAO (RAVE)",
+    "cmc_id": 38967,
+    "confirm": false
+  },
+  "SNX": {
+    "address": "0x9Ac983826058b8a9C7Aa1C9171441191232E8404",
+    "name": "BNB pegged Synthetix",
+    "cmc_id": 2586,
+    "confirm": false
+  },
+  "FORM": {
+    "address": "0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284",
+    "name": "Four (FORM)",
+    "cmc_id": 23635,
+    "confirm": false
+  },
+  "LAB": {
+    "address": "0x7ec43Cf65F1663F820427C62A5780b8f2E25593A",
+    "name": "LAB (BSC)",
+    "cmc_id": 33223,
+    "confirm": false
+  },
+  "HTX": {
+    "address": "0x61EC85aB89377db65762E234C946b5c25A56E99e",
+    "name": "HTX (BEP-20)",
+    "cmc_id": 29160,
+    "confirm": false
+  },
+  "USDf": {
+    "address": "0xb3b02E4A9Fb2bD28CC2ff97B0aB3F6B3Ec1eE9D2",
+    "name": "Falcon USD (USDf)",
+    "cmc_id": 35721,
+    "confirm": false
+  },
+  "CTM": {
+    "address": "0xc8Fb80fCc03f699C70ff0CC08C09106288888888",
+    "name": "c8ntinuum (CTM)",
+    "cmc_id": 37745,
+    "confirm": false
+  },
+  "BDX": {
+    "address": "0x6ad12E761b438beA3EA09F6C6266556Bb24C2181",
+    "name": "Beldex (BEP-20)",
+    "cmc_id": 3987,
+    "confirm": false
+  },
+  "SLX": {
+    "address": "0x02bcC4C181B83a8c0A342BC003389CbEcb4BC54D",
+    "name": "Solstice (SLX)",
+    "cmc_id": 40047,
+    "confirm": false
+  },
+  "UB": {
+    "address": "0x40b8129B786D766267A7a118cF8C07E31CDB6Fde",
+    "name": "Unibase (UB)",
+    "cmc_id": 38339,
+    "confirm": false
+  },
+  "DUCKY": {
+    "address": "0xaDB50D6a3f931E5b4A14D06A4A77fe71171A462f",
+    "name": "Ducky (BSC)",
+    "cmc_id": 33852,
+    "confirm": false
+  },
+  "FRAX": {
+    "address": "0x90C97F71E18723b0Cf0dfa30ee176Ab653E89F40",
+    "name": "Legacy Frax Dollar (BEP-20)",
+    "cmc_id": 6952,
+    "confirm": false
+  },
+  "BILL": {
+    "address": "0xDf24f8c21Cb404B3031a450D8e049D6E39FC1fA5",
+    "name": "Billions Network (BILL)",
+    "cmc_id": 39545,
+    "confirm": false
+  },
+  "WFI": {
+    "address": "0x90c48855Bb69f9D2C261Efd0D8C7F35990F2dd6f",
+    "name": "WeFi (WFI)",
+    "cmc_id": 34261,
+    "confirm": false
+  },
+  "KOGE": {
+    "address": "0xe6DF05CE8C8301223373CF5B969AFCb1498c5528",
+    "name": "48 Club Token (KOGE)",
+    "cmc_id": 7184,
+    "confirm": false
+  },
+  "ALE": {
+    "address": "0x9dCE13E71B11eb5Df66ca269bD657696587Fd4E2",
+    "name": "Ailey (ALE)",
+    "cmc_id": 30605,
+    "confirm": false
+  },
+  "FRXUSD": {
+    "address": "0x80Eede496655FB9047dd39d9f418d5483ED600df",
+    "name": "Frax USD (FRXUSD)",
+    "cmc_id": 36039,
+    "confirm": false
+  },
+  "USDF": {
+    "address": "0xb3b02E4A9Fb2bD28CC2ff97B0aB3F6B3Ec1eE9D2",
+    "name": "Falcon USD (USDF alias = USDf)",
+    "cmc_id": 35721,
+    "confirm": false
+  },
+  "GOMINING": {
+    "address": "0x7Ddc52c4De30e94Be3A6A0A2b259b2850f421989",
+    "name": "GoMining (BEP-20)",
+    "cmc_id": 10180,
+    "confirm": false
+  },
+  "VCNT": {
+    "address": "0xc6BDFC4f2E90196738873E824a9eFa03F7c64176",
+    "name": "ViciCoin (VCNT)",
+    "cmc_id": 28656,
+    "confirm": false
+  },
+  "GUA": {
+    "address": "0xA5C8e1513B6A08334b479fe4D71F1253259469BE",
+    "name": "SUPERFORTUNE (GUA)",
+    "cmc_id": 38984,
+    "confirm": false
+  },
+  "DUSD": {
+    "address": "0xaf44A1E76F56eE12ADBB7ba8acD3CbD474888122",
+    "name": "StandX DUSD",
+    "cmc_id": 36762,
+    "confirm": false
+  },
+  "SMILEK": {
+    "address": "0x4f9d3AdbfAF4579518b1Ca7E06468A363897B997",
+    "name": "Smilek to the Bank",
+    "cmc_id": 10186,
+    "confirm": false
+  },
+  "0G": {
+    "address": "0x4B948d64dE1F71fCd12fB586f4c776421a35b3eE",
+    "name": "0G (BEP-20)",
+    "cmc_id": 38337,
+    "confirm": false
+  },
+  "BEAM": {
+    "address": "0x62D0A8458eD7719FDAF978fe5929C6D342B0bFcE",
+    "name": "Beam (BEP-20)",
+    "cmc_id": 28298,
+    "confirm": false
+  },
+  "MY": {
+    "address": "0xF0EBB572643336834d516C485ad31d3299999999",
+    "name": "MetYa (MY)",
+    "cmc_id": 35269,
+    "confirm": false
+  },
+  "SLX_DUP": {
+    "address": null,
+    "name": "SLX appears twice in the 149-token list; resolved once as Solstice (id=40047). Second occurrence is a duplicate in the brief.",
+    "cmc_id": null,
+    "confirm": true,
+    "note": "SLX listed twice in hackathon brief; both resolve to Solstice (id=40047) 0x02bcC4C181B83a8c0A342BC003389CbEcb4BC54D. Duplicate entry skipped."
+  },
+  "SOON": {
+    "address": "0xb9E1Fd5A02D3A33b25a14d661414E6ED6954a721",
+    "name": "SOON (BSC)",
+    "cmc_id": 36542,
+    "confirm": false
+  },
+  "REAL": {
+    "address": "0x65e7a112dB1142EAE919201b1232f7aA488Ed83c",
+    "name": "RealLink (BSC)",
+    "cmc_id": 14721,
+    "confirm": false
+  },
+  "Q": {
+    "address": "0xc07e1300dc138601FA6B0b59f8D0FA477e690589",
+    "name": "Quack AI (Q)",
+    "cmc_id": 38236,
+    "confirm": false
+  },
+  "AIOZ": {
+    "address": "0x33d08D8C7a168333a85285a68C0042b39fC3741D",
+    "name": "AIOZ Network (BEP-20)",
+    "cmc_id": 9104,
+    "confirm": false
+  },
+  "ZIG": {
+    "address": "0x8C907e0a72C3d55627E853f4ec6a96b0C8771145",
+    "name": "ZIGChain (BSC)",
+    "cmc_id": 9260,
+    "confirm": false
+  },
+  "YFI": {
+    "address": "0x88f1A5ae2A3BF98AEAF342D26B30a79438c9142e",
+    "name": "yearn.finance (BEP-20)",
+    "cmc_id": 5864,
+    "confirm": false
+  },
+  "TAC": {
+    "address": "0x1219c409faBe2C27Bd0D1A565daeed9Bd9f271dE",
+    "name": "TAC Protocol (BEP-20)",
+    "cmc_id": 37338,
+    "confirm": false
+  },
+  "lisUSD": {
+    "address": "0x0782b6d8c4551B9760e74c0545a9bCD90bdc41E5",
+    "name": "Lista USD (HAY successor)",
+    "cmc_id": null,
+    "confirm": false
+  },
+  "CYS": {
+    "address": "0x0C69199C1562233640e0Db5Ce2c399A88eB507C7",
+    "name": "Cysic (CYS)",
+    "cmc_id": 39071,
+    "confirm": false
+  },
+  "ZAMA": {
+    "address": "0x6907A5986C4950Bdaf2F81828Ec0737ce787519f",
+    "name": "Zama (BEP-20)",
+    "cmc_id": 39332,
+    "confirm": false
+  },
+  "TRIA": {
+    "address": "0xb0b92de23bAa85fB06208277E925ceD53edab482",
+    "name": "Tria (BEP-20)",
+    "cmc_id": 39382,
+    "confirm": false
+  },
+  "HUMA": {
+    "address": "0x92516e0DDf1dDBF7FAB1b79CaC26689fDC5ba8e6",
+    "name": "Huma Finance (BEP-20)",
+    "cmc_id": 36576,
+    "confirm": false
+  },
+  "PLUME": {
+    "address": "0x5aFadCd1E8E3CA78Ee2D37100102f2aec8Bc0Aa8",
+    "name": "Plume (BEP-20)",
+    "cmc_id": 35364,
+    "confirm": false
+  },
+  "ZIL": {
+    "address": "0xb86AbCb37C3A4B64f74f59301AFF131a1BEcC787",
+    "name": "BNB pegged Zilliqa Token",
+    "cmc_id": 2469,
+    "confirm": false
+  },
+  "XPR": {
+    "address": "0x5de3939b2F811A61d830E6F52d13B066881412ab",
+    "name": "XPR Network (BSC)",
+    "cmc_id": 5350,
+    "confirm": false
+  },
+  "ZETA": {
+    "address": "0x0000028a2eB8346cd5c0267856aB7594B7a55308",
+    "name": "ZetaChain (BEP-20)",
+    "cmc_id": 21259,
+    "confirm": false
+  },
+  "BabyDoge": {
+    "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+    "name": "Baby Doge Coin (BEP-20)",
+    "cmc_id": 10407,
+    "confirm": false
+  },
+  "NILA": {
+    "address": "0x00f8Da33734FeB9b946fEC2228C25072D2e2E41f",
+    "name": "MindWaveDAO (NILA)",
+    "cmc_id": 36302,
+    "confirm": false
+  },
+  "ROSE": {
+    "address": "0xF00600eBC7633462BC4F9C61eA2cE99F5AAEBd4a",
+    "name": "Oasis (ROSE BEP-20)",
+    "cmc_id": 7653,
+    "confirm": false
+  },
+  "VELO": {
+    "address": "0xf486ad071f3bEE968384D2E39e2D8aF0fCf6fd46",
+    "name": "Velo (BEP-20)",
+    "cmc_id": 7127,
+    "confirm": false
+  },
+  "UAI": {
+    "address": "0x3E5d4f8aee0D9B3082d5f6DA5D6e225D17ba9ea0",
+    "name": "UnifAI Network (UAI)",
+    "cmc_id": 38841,
+    "confirm": false
+  },
+  "BRETT": {
+    "address": "0xA7440029ecA41dEaBd8775Ef1D6086b37d4dF8D6",
+    "name": "Brett (BEP-20)",
+    "cmc_id": 29743,
+    "confirm": false
+  },
+  "OPEN": {
+    "address": "0xA227Cc36938f0c9E09CE0e64dfab226cad739447",
+    "name": "OpenLedger (OPEN)",
+    "cmc_id": 37456,
+    "confirm": false
+  },
+  "BSB": {
+    "address": "0x595dEaad1eB5476Ff1E649fDb7EFC36F1E4679cc",
+    "name": "Block Street (BSB)",
+    "cmc_id": 38889,
+    "confirm": false
+  },
+  "TOSHI": {
+    "address": "0x6a2608Dabe09bc1128EEC7275B92DFB939D5Db3f",
+    "name": "Toshi (BEP-20)",
+    "cmc_id": 27750,
+    "confirm": false
+  },
+  "BAS": {
+    "address": "0x0F0df6cB17ee5E883eddFEf9153fC6036BDB4e37",
+    "name": "BNB Attestation Service (BAS)",
+    "cmc_id": 37387,
+    "confirm": false
+  },
+  "ACH": {
+    "address": "0xBc7d6B50616989655AfD682fb42743507003056D",
+    "name": "Alchemy Pay (BEP-20)",
+    "cmc_id": 6958,
+    "confirm": false
+  },
+  "AXL": {
+    "address": "0x8b1f4432F943c465A973FeDC6d7aa50Fc96f1f65",
+    "name": "Axelar Token (BEP-20)",
+    "cmc_id": 17799,
+    "confirm": false
+  },
+  "LUR": {
+    "address": "0xc66B6f38aE5053A109cfd8639E0Ee17EC69cf788",
+    "name": "Lumera Health (LUR)",
+    "cmc_id": 36804,
+    "confirm": false
+  },
+  "ELF": {
+    "address": "0xa3f020a5C92e15be13CAF0Ee5C95cF79585EeCC9",
+    "name": "aelf (BEP-20)",
+    "cmc_id": 2299,
+    "confirm": false
+  },
+  "KAVA": {
+    "address": "0x9BAFC8d4b487cEBff201721702507a3E2C67ad79",
+    "name": "Kava (BEP-20)",
+    "cmc_id": 4846,
+    "confirm": false
+  },
+  "APR": {
+    "address": "0x299AD4299Da5b2b93Fba4c96967B040C7F611099",
+    "name": "aPriori (APR)",
+    "cmc_id": 38569,
+    "confirm": false
+  },
+  "IRYS": {
+    "address": "0x91152B4Ef635403efBAe860edD0F8c321d7c035d",
+    "name": "Irys (BEP-20)",
+    "cmc_id": 38978,
+    "confirm": false
+  },
+  "EURI": {
+    "address": "0x9d1A7A3191102e9F900Faa10540837ba84dCBAE7",
+    "name": "Eurite (EURI BEP-20)",
+    "cmc_id": 32644,
+    "confirm": false
+  },
+  "XUSD": {
+    "address": "0xF81aC2E1A0373ddE1BcE01E2Fe694a9b7E3bfcB9",
+    "name": "StraitsX USD (XUSD)",
+    "cmc_id": 32372,
+    "confirm": false
+  },
+  "BARD": {
+    "address": "0xd23A186A78c0B3B805505E5f8ea4083295ef9f3a",
+    "name": "Lombard (BARD)",
+    "cmc_id": 38408,
+    "confirm": false
+  },
+  "DUSK": {
+    "address": "0xB2BD0749DBE21f623d9BABa856D3B0f0e1BFEc9C",
+    "name": "Dusk (BEP-20)",
+    "cmc_id": 4092,
+    "confirm": false
+  },
+  "SUSHI": {
+    "address": "0x947950BcC74888a40Ffa2593C5798F11Fc9124C4",
+    "name": "SushiToken on BSC",
+    "cmc_id": 6758,
+    "confirm": false
+  },
+  "PEAQ": {
+    "address": "0x8b9Ee39195eA99d6ddD68030F44131116bc218F6",
+    "name": "peaq (BEP-20)",
+    "cmc_id": 14588,
+    "confirm": false
+  },
+  "COAI": {
+    "address": "0x0A8D6C86e1bcE73fE4D0bD531e1a567306836EA5",
+    "name": "ChainOpera AI (COAI)",
+    "cmc_id": 38489,
+    "confirm": false
+  },
+  "BDCA": {
+    "address": "0x0c8382719ef242CaE2247E4DeCb2891fBF699818",
+    "name": "BitDCA (BDCA)",
+    "cmc_id": 35637,
+    "confirm": false
+  },
+  "XAUM": {
+    "address": "0x23AE4fd8E7844cdBc97775496eBd0E8248656028",
+    "name": "Matrixdock Gold (XAUM)",
+    "cmc_id": 34212,
+    "confirm": false
+  },
+  "WBNB": {
+    "address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "name": "Wrapped BNB (route hop only - not a scored position)",
+    "cmc_id": 7192,
+    "confirm": false
+  }
+}
