@@ -1,0 +1,8 @@
+httpx>=0.28
+numpy>=2.0
+pandas>=2.0
+requests>=2.30
+
+[dev]
+pytest>=9.0
+pytest-httpx
