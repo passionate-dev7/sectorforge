@@ -1,0 +1,109 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SectorForge Strategy Spec",
+  "type": "object",
+  "required": ["$schema", "generated_at", "regime", "sector_scores", "token_signals", "portfolio_targets"],
+  "additionalProperties": true,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "const": "sectorforge-strategy-spec-v1"
+    },
+    "generated_at": {
+      "type": "string",
+      "description": "ISO 8601 UTC timestamp"
+    },
+    "regime": {
+      "type": "object",
+      "required": ["fear_greed_value", "fear_greed_label", "regime_mode"],
+      "properties": {
+        "fear_greed_value":  { "type": "integer", "minimum": 0, "maximum": 100 },
+        "fear_greed_label":  { "type": "string" },
+        "regime_mode":       { "type": "string" },
+        "size_multiplier":   { "type": "number" },
+        "rotation_allowed":  { "type": "boolean" }
+      }
+    },
+    "sector_scores": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category_id", "name", "sector_score", "selected"],
+        "properties": {
+          "category_id":   { "type": "string" },
+          "name":          { "type": "string" },
+          "roc_7d":        { "type": "number" },
+          "roc_z":         { "type": "number" },
+          "breadth":       { "type": "number" },
+          "breadth_z":     { "type": "number" },
+          "sector_score":  { "type": "number" },
+          "volume_24h":    { "type": "number" },
+          "regime_gated":  { "type": "boolean" },
+          "selected":      { "type": "boolean" }
+        }
+      }
+    },
+    "token_signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["symbol", "sector_name", "action", "allocation_pct", "entry", "exit"],
+        "properties": {
+          "symbol":         { "type": "string" },
+          "cmc_id":         { "type": "integer" },
+          "sector_name":    { "type": "string" },
+          "momentum_7d":    { "type": "number" },
+          "momentum_24h":   { "type": "number" },
+          "volume_24h":     { "type": "number" },
+          "token_score":    { "type": "number" },
+          "allocation_pct": { "type": "number" },
+          "action":         { "type": "string", "enum": ["BUY", "HOLD", "AVOID"] },
+          "confidence":     { "type": "string", "enum": ["HIGH", "MEDIUM", "LOW"] },
+          "lag_guard_hit":  { "type": "boolean" },
+          "rationale":      { "type": "string" },
+          "entry": {
+            "type": "object",
+            "required": ["action", "entry_type", "suggested_allocation_pct"],
+            "properties": {
+              "action":                   { "type": "string" },
+              "entry_type":               { "type": "string" },
+              "suggested_allocation_pct": { "type": "number", "minimum": 0, "maximum": 70 }
+            }
+          },
+          "exit": {
+            "type": "object",
+            "required": ["take_profit_pct", "stop_loss_pct", "max_hold_hours"],
+            "properties": {
+              "take_profit_pct":  { "type": "number" },
+              "stop_loss_pct":    { "type": "number" },
+              "max_hold_hours":   { "type": "integer" },
+              "invalidation":     { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "portfolio_targets": {
+      "type": "object",
+      "required": ["max_positions", "max_total_deployed_pct", "cash_reserve_pct"],
+      "properties": {
+        "max_positions":          { "type": "integer" },
+        "max_total_deployed_pct": { "type": "number" },
+        "cash_reserve_pct":       { "type": "number" },
+        "active_signal_count":    { "type": "integer" }
+      }
+    },
+    "backtest_reference": {
+      "type": "object",
+      "properties": {
+        "strategy_id":          { "type": "string" },
+        "oos_sharpe":           { "type": "number" },
+        "oos_cagr_pct":         { "type": "number" },
+        "oos_max_dd_pct":       { "type": "number" },
+        "oos_hit_rate_pct":     { "type": "number" },
+        "walk_forward_periods": { "type": "integer" },
+        "backtest_report_path": { "type": "string" }
+      }
+    }
+  }
+}
