@@ -1,0 +1,29 @@
+{
+  "strategy_id": "sectorforge-v1",
+  "generated_at": "2026-06-21T11:22:00+00:00",
+  "cost_model_bps": 140,
+  "cost_model_pct": 1.4,
+  "symbols_tested": 0,
+  "aggregate": {
+    "num_symbols": 0,
+    "error": "no_symbols_with_sufficient_data"
+  },
+  "per_symbol": {},
+  "error": "insufficient_data",
+  "note": "OHLCV: CMC historical is 403 on our API tier \u2014 CoinGecko free daily API used as documented fallback (same as CrossFlow/PulseLead). # CONFIRM CMC OHLCV tier availability for full production deployment.",
+  "live_spec_summary": {
+    "generated_at": "2026-06-21T11:21:37+00:00",
+    "regime": {
+      "fear_greed_value": 22,
+      "fear_greed_label": "Fear",
+      "regime_mode": "FEAR",
+      "size_multiplier": 1.1,
+      "rotation_allowed": true
+    },
+    "active_signals": 0,
+    "selected_sectors": [
+      "CMC Labs",
+      "Launchpad"
+    ]
+  }
+}

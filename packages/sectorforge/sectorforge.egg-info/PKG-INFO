@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: sectorforge
+Version: 1.0.0
+Summary: CMC Category/Sector Rotation Strategy Skill — BNB Hack Track 2
+Requires-Python: >=3.12
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: matplotlib>=3.8.0
+Requires-Dist: openai>=1.30.0
+Requires-Dist: jsonschema>=4.22.0
+Requires-Dist: fastapi>=0.111.0
+Requires-Dist: uvicorn>=0.30.0

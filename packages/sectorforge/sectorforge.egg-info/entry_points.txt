@@ -1,0 +1,2 @@
+[console_scripts]
+sectorforge = sectorforge.run:main
